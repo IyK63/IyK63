@@ -28,10 +28,8 @@ programming, electronics and 3D printing.
 
 ## Projects
 
-### DESK-01
-A custom ESP32-powered desktop companion featuring
-real-time weather, computer performance monitoring,
-a touchscreen interface and a 3D-printed enclosure.
+### [DESK-01](https://github.com/IyK63/DESK-01)
+I built a portrait ESP32 touchscreen for my desk in Abu Dhabi and 3D-printed its enclosure. It shows local time, weather and a monthly calendar. I’m debugging the connection that brings live performance readings from my Windows PC.
 
 ### DESK-01 Prayer Clock
 An ESP32-based standalone prayer clock featuring
